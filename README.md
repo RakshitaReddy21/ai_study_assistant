@@ -108,7 +108,7 @@ Application) derived from your saved notes on any topic.
 
 ```bash
 # Clone the repo
-git clone https://github.com/yourusername/ai-study-assistant.git
+git clone https://github.com/yourusername/ai_study_assistant.git
 cd ai-study-assistant
 
 # Create virtual environment
