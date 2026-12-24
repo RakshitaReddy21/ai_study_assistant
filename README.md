@@ -234,4 +234,4 @@ MIT License — see [LICENSE](LICENSE) for details.
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@vandanamarripati](https://github.com/vandanamarripati)
+- GitHub: https://github.com/RakshitaReddy21
